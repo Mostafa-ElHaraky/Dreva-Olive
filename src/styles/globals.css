@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+@theme {
+  --color-olive-dark: #556B2F;
+  --color-olive-medium: #6B8E23;
+  --color-olive-light: #d4d9be;
+  --color-black: #2F4F4F;
+  --color-gold: #D4AF37;
+  --color-gold-light: #e8c96f;
+  --color-gold-dark: #b8941f;
+  --color-cream: #F5F5DC;
+  --color-light-beige: #FAF3E0;
+  --color-earth-brown: #8B4513;
+  --color-white: #ffffff;
+}
+
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--color-light-beige);
+    color: var(--color-black);
+    line-height: 1.6;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+    line-height: 1.2;
+    color: var(--color-olive-dark);
+  }
+
+  h1 {
+    font-size: 3.5rem;
+    font-weight: 600;
+  }
+
+  h2 {
+    font-size: 2.5rem;
+    font-weight: 600;
+  }
+
+  h3 {
+    font-size: 2rem;
+    font-weight: 500;
+  }
+
+  h4 {
+    font-size: 1.5rem;
+    font-weight: 500;
+  }
+
+  p {
+    font-size: 1rem;
+    line-height: 1.8;
+  }
+
+  @media (max-width: 768px) {
+    h1 {
+      font-size: 2.5rem;
+    }
+    h2 {
+      font-size: 2rem;
+    }
+    h3 {
+      font-size: 1.5rem;
+    }
+  }
+}
+
+@layer components {
+  .gradient-gold {
+    background: linear-gradient(135deg, var(--color-gold) 0%, var(--color-gold-light) 100%);
+  }
+  
+  .gradient-olive {
+    background: linear-gradient(135deg, var(--color-olive-dark) 0%, var(--color-olive-medium) 100%);
+  }
+  
+  .glass-effect {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(10px);
+  }
+  
+  .hover-lift {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .hover-lift:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  }
+}
+
+/* Custom Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeInUp {
+  animation: fadeInUp 0.6s ease-out;
+}
