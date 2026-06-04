@@ -33,59 +33,95 @@ export default function StoryPage() {
       <section className="py-20 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="space-y-16">
           {/* 1890 */}
-          <div className="relative pl-8 border-l-2 border-[var(--color-gold)]">
-            <div className="absolute -left-3 top-0 w-6 h-6 bg-[var(--color-gold)] rounded-full" />
-            <div className="mb-2">
-              <span className="inline-block px-3 py-1 bg-[var(--color-gold)] text-[var(--color-black)] rounded-full text-sm">
-                1890
-              </span>
+          <div className="relative pl-8 border-l-2 border-[var(--color-gold)] flex flex-col sm:flex-row gap-6 items-start">
+            <div className="absolute -left-3 top-2 w-6 h-6 bg-[var(--color-gold)] rounded-full border-4 border-[var(--color-light-beige)]" />
+            <div className="flex-shrink-0">
+              <img
+                src="/first-dad.JPG"
+                alt="1890 - The Roots"
+                className="w-32 h-32 md:w-40 md:h-40 rounded-full object-cover border-2 border-[var(--color-gold)] shadow-md hover:scale-105 transition-transform duration-300"
+              />
             </div>
-            <h3 className="text-[var(--color-olive-dark)] mb-3">The Roots</h3>
-            <p className="text-[var(--color-olive-medium)]">
-              Our family's first olive groves were planted in the Tunisian countryside, some of which still thrive today. With care passed down through generations, the foundation was laid for a legacy built on respect for the land and a love for the olive tree.
-            </p>
+            <div className="flex-grow">
+              <div className="mb-2">
+                <span className="inline-block px-3 py-1 bg-[var(--color-gold)] text-[var(--color-black)] rounded-full text-sm font-semibold">
+                  1890
+                </span>
+              </div>
+              <h3 className="text-[var(--color-olive-dark)] mb-3">The Roots</h3>
+              <p className="text-[var(--color-olive-medium)]">
+                Our family's first olive groves were planted in the Tunisian countryside, some of which still thrive today. With care passed down through generations, the foundation was laid for a legacy built on respect for the land and a love for the olive tree.
+              </p>
+            </div>
           </div>
 
           {/* Second generation */}
-          <div className="relative pl-8 border-l-2 border-[var(--color-gold)]">
-            <div className="absolute -left-3 top-0 w-6 h-6 bg-[var(--color-gold)] rounded-full" />
-            <div className="mb-2">
-              <span className="inline-block px-3 py-1 bg-[var(--color-gold)] text-[var(--color-black)] rounded-full text-sm">
-                1950s
-              </span>
+          <div className="relative pl-8 border-l-2 border-[var(--color-gold)] flex flex-col sm:flex-row gap-6 items-start">
+            <div className="absolute -left-3 top-2 w-6 h-6 bg-[var(--color-gold)] rounded-full border-4 border-[var(--color-light-beige)]" />
+            <div className="flex-shrink-0">
+              <img
+                src="/second-dad.JPG"
+                alt="1950s - Expanding the Heritage"
+                className="w-32 h-32 md:w-40 md:h-40 rounded-full object-cover border-2 border-[var(--color-gold)] shadow-md hover:scale-105 transition-transform duration-300"
+              />
             </div>
-            <h3 className="text-[var(--color-olive-dark)] mb-3">Expanding the Heritage</h3>
-            <p className="text-[var(--color-olive-medium)]">
-              The second generation deepened the family's bond with the olive groves, expanding cultivation while safeguarding traditional methods. This era strengthened the commitment to quality that would define our future.
-            </p>
+            <div className="flex-grow">
+              <div className="mb-2">
+                <span className="inline-block px-3 py-1 bg-[var(--color-gold)] text-[var(--color-black)] rounded-full text-sm font-semibold">
+                  1950s
+                </span>
+              </div>
+              <h3 className="text-[var(--color-olive-dark)] mb-3">Expanding the Heritage</h3>
+              <p className="text-[var(--color-olive-medium)]">
+                The second generation deepened the family's bond with the olive groves, expanding cultivation while safeguarding traditional methods. This era strengthened the commitment to quality that would define our future.
+              </p>
+            </div>
           </div>
 
           {/* Third generation - organic & recognition */}
-          <div className="relative pl-8 border-l-2 border-[var(--color-gold)]">
-            <div className="absolute -left-3 top-0 w-6 h-6 bg-[var(--color-gold)] rounded-full" />
-            <div className="mb-2">
-              <span className="inline-block px-3 py-1 bg-[var(--color-gold)] text-[var(--color-black)] rounded-full text-sm">
-                1980s
-              </span>
+          <div className="relative pl-8 border-l-2 border-[var(--color-gold)] flex flex-col sm:flex-row gap-6 items-start">
+            <div className="absolute -left-3 top-2 w-6 h-6 bg-[var(--color-gold)] rounded-full border-4 border-[var(--color-light-beige)]" />
+            <div className="flex-shrink-0">
+              <img
+                src="/third-dad.JPG"
+                alt="1980s - Organic Pioneers"
+                className="w-32 h-32 md:w-40 md:h-40 rounded-full object-cover border-2 border-[var(--color-gold)] shadow-md hover:scale-105 transition-transform duration-300"
+              />
             </div>
-            <h3 className="text-[var(--color-olive-dark)] mb-3">Organic Pioneers</h3>
-            <p className="text-[var(--color-olive-medium)]">
-              The third generation embraced organic farming, earning international recognition for the exceptional quality of our olive oil. Our commitment to sustainable, chemical-free cultivation became a cornerstone of the family's values.
-            </p>
+            <div className="flex-grow">
+              <div className="mb-2">
+                <span className="inline-block px-3 py-1 bg-[var(--color-gold)] text-[var(--color-black)] rounded-full text-sm font-semibold">
+                  1980s
+                </span>
+              </div>
+              <h3 className="text-[var(--color-olive-dark)] mb-3">Organic Pioneers</h3>
+              <p className="text-[var(--color-olive-medium)]">
+                The third generation embraced organic farming, earning international recognition for the exceptional quality of our olive oil. Our commitment to sustainable, chemical-free cultivation became a cornerstone of the family's values.
+              </p>
+            </div>
           </div>
 
           {/* Today - DREVA brand */}
-          <div className="relative pl-8 border-l-2 border-[var(--color-gold)]">
-            <div className="absolute -left-3 top-0 w-6 h-6 bg-[var(--color-gold)] rounded-full" />
-            <div className="mb-2">
-              <span className="inline-block px-3 py-1 bg-[var(--color-gold)] text-[var(--color-black)] rounded-full text-sm">
-                Today
-              </span>
+          <div className="relative pl-8 border-l-2 border-[var(--color-gold)] flex flex-col sm:flex-row gap-6 items-start">
+            <div className="absolute -left-3 top-2 w-6 h-6 bg-[var(--color-gold)] rounded-full border-4 border-[var(--color-light-beige)]" />
+            <div className="flex-shrink-0">
+              <img
+                src="/fourth-dad.PNG"
+                alt="Today - The Birth of DREVA"
+                className="w-32 h-32 md:w-40 md:h-40 rounded-full object-cover border-2 border-[var(--color-gold)] shadow-md hover:scale-105 transition-transform duration-300"
+              />
             </div>
-            <h3 className="text-[var(--color-olive-dark)] mb-3">The Birth of DREVA</h3>
-            <p className="text-[var(--color-olive-medium)]">
-              Brahim Boussoffara, founder of the DREVA brand, carries forward three generations of expertise. Under his leadership, we hand‑pick olives at peak ripeness and cold‑press them within hours. The result is a 100% organic, pure extra virgin olive oil – offered in two distinct ranges: Soft and Robust – embodying the very essence of Tunisian excellence.
-            </p>
+            <div className="flex-grow">
+              <div className="mb-2">
+                <span className="inline-block px-3 py-1 bg-[var(--color-gold)] text-[var(--color-black)] rounded-full text-sm font-semibold">
+                  Today
+                </span>
+              </div>
+              <h3 className="text-[var(--color-olive-dark)] mb-3">The Birth of DREVA</h3>
+              <p className="text-[var(--color-olive-medium)]">
+                Brahim Boussoffara, founder of the DREVA brand, carries forward three generations of expertise. Under his leadership, we hand‑pick olives at peak ripeness and cold‑press them within hours. The result is a 100% organic, pure extra virgin olive oil – offered in two distinct ranges: Soft and Robust – embodying the very essence of Tunisian excellence.
+              </p>
+            </div>
           </div>
         </div>
       </section>
@@ -141,8 +177,8 @@ export default function StoryPage() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div className="relative h-[500px] rounded-2xl overflow-hidden">
               <img
-                src="/family_dreva.jpg"
-                alt="Family olive grove in Tunisia"
+                src="/fourth-dad.PNG"
+                alt="Family founder Brahim Boussoffara"
                 className="w-full h-full object-cover"
               />
             </div>
