@@ -22,10 +22,10 @@ DREVA is a **static brand presentation website** that tells the story of a famil
 
 ### Purpose
 
-- 📖 **Brand Storytelling** – Share the family history since 1890
-- 🫒 **Product Showcase** – Display olive oil collections visually
-- 📱 **Digital Presence** – Establish brand identity online
-- 📞 **Lead Generation** – Provide contact information for inquiries
+-  **Brand Storytelling** – Share the family history since 1890
+-  **Product Showcase** – Display olive oil collections visually
+-  **Digital Presence** – Establish brand identity online
+-  **Lead Generation** – Provide contact information for inquiries
 
 ---
 
@@ -151,9 +151,9 @@ Open [http://localhost:3000](http://localhost:3000) to view the website.
 
 The website includes contact information for business inquiries:
 
-- 📍 **Location:** Mahdia, Tunisia
-- 💬 **WhatsApp:** +216 95 297 649
-- ✉️ **Email:** fatimid.trade@gmail.com
+-  **Location:** Mahdia, Tunisia
+-  **WhatsApp:** +216 95 297 649
+-  **Email:** fatimid.trade@gmail.com
 
 Customers interested in purchasing must contact the company directly via WhatsApp or email.
 
@@ -163,12 +163,12 @@ Customers interested in purchasing must contact the company directly via WhatsAp
 
 | Limitation | Description |
 |------------|-------------|
-| ❌ No E-commerce | Cannot add products to cart or checkout |
-| ❌ No Payment Gateway | No payment processing |
-| ❌ No Backend | No database, no API, no user accounts |
-| ❌ No CMS | Products are hardcoded in components |
-| ❌ No Order Management | Cannot place or track orders |
-| ✅ Pure Frontend | Static presentation only |
+|  No E-commerce | Cannot add products to cart or checkout |
+|  No Payment Gateway | No payment processing |
+|  No Backend | No database, no API, no user accounts |
+|  No CMS | Products are hardcoded in components |
+|  No Order Management | Cannot place or track orders |
+|  Pure Frontend | Static presentation only |
 
 ---
 
